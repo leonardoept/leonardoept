@@ -1,16 +1,36 @@
-## Hi there 👋
+# Hola, soy Leonardo Pérez 👋
 
-<!--
-**leonardoept/leonardoept** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**QA Engineer · Test Automation (Java · Python) · API · SQL · Banca y Fintech** · Córdoba, Argentina 🇦🇷
 
-Here are some ideas to get you started:
+Más de 6 años en pruebas de sistemas (5 en Accenture) y 10 años previos en operaciones bancarias. Automatizo pruebas de UI, API y datos, y las corro en CI.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🇬🇧 *QA Engineer with 6+ years in software testing (5 at Accenture) and a banking background. I automate UI, API and data checks with Java and Python, running in CI.*
+
+## 🧰 Stack
+
+| Área | Herramientas |
+|---|---|
+| UI | Selenium WebDriver · Playwright · Page Object Model |
+| API | RestAssured · requests · Postman |
+| BDD | Cucumber (Gherkin) |
+| Datos | SQL Server · validación de datos y procesos batch |
+| CI / entornos | GitHub Actions · Docker Compose |
+| Lenguajes | Java · Python |
+| Frameworks | TestNG · Pytest · Maven |
+
+## 📂 Proyectos
+
+| Repo | Qué muestra | Stack |
+|---|---|---|
+| [qa-automation-java](https://github.com/leonardoept/qa-automation-java) | UI, API y escenarios BDD en español · 14 tests en CI | Java 21 · Selenium · TestNG · RestAssured · Cucumber |
+| [qa-automation-portfolio](https://github.com/leonardoept/qa-automation-portfolio) | UI con Page Object Model y tests de API · 9 tests en CI | Python · Playwright · Pytest · requests |
+| [qa-data-validation](https://github.com/leonardoept/qa-data-validation) | Conciliación bancaria batch vs core y 16 validaciones de integridad · entorno con Docker Compose | SQL Server · Docker · GitHub Actions |
+
+## 🌱 Aprendiendo ahora
+
+- Certificación **CertiProf AI Agent Manager**
+- Playwright con **TypeScript**, **Postman + Newman** en CI y performance con **k6**
+
+## 📫 Contacto
+
+[LinkedIn](https://www.linkedin.com/in/leonardopereztesterqa)
